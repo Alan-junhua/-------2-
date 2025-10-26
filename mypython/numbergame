@@ -37,4 +37,4 @@ while playing:
             playing = False
             break
         else:
-            print("输入有误，请输入Y或N:")
+            print("666输入有误，请输入Y或N:")
